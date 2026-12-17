@@ -1,0 +1,19 @@
+{
+  "name": "chatbot-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "setup": "node scripts/setup.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "@google/genai": "^2.32.0",
+    "express": "^5.3.0",
+    "marked": "^18.4.1",
+    "mongoose": "^9.13.3",
+    "pdf-parse": "^2.4.5"
+  }
+}

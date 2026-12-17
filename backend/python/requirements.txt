@@ -1,0 +1,10 @@
+pillow
+numpy
+opencv-python-headless
+onnxruntime
+imageio-ffmpeg
+python-docx
+openpyxl
+python-pptx
+pypdf
+pypdfium2
