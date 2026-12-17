@@ -1,4 +1,6 @@
-# Chat
+# SAATHII
+
+An AI assistant with a chat app (Gyan) and a GenAI agent (Scheme Saathi) that helps people find government schemes.
 
 A ChatGPT-style chatbot with a **React** frontend, a **Node/Express** backend and a **MongoDB** database.
 The AI is **Google Gemini** (free tier) or **Claude** (paid API), chosen in `backend/.env`.
